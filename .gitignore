@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.dsh-cache/
+*.ogg
+*.oga
+*.opus
+*.mp3
+*.m4a
+*.wav
+transcript*.txt
+transcript*.json
